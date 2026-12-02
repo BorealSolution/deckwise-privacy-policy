@@ -6,7 +6,7 @@ Live URL once published: `https://borealsolution.github.io/deckwise-privacy-poli
 
 ## Before publishing
 
-1. The contact address in both cards is the shared Boreal Solution support address (supportsleepbound@gmail.com).
+1. The contact address in both cards is the shared Boreal Solution support address (sleepboundsupport@gmail.com).
 2. Re-read the policy against the current app. It describes the app as of 2026-11-28: on-device progress only, Google Play Billing on the device for purchases (no purchase server), Google AdMob ads for free users only (section 3), Firebase Analytics and Crashlytics (section 4), opt-in local reminders, Google Play's rating window, no GPS location. If you add or remove a service, update sections 2 to 4, 7 and 12 first.
 3. Make the Google Play Data safety form match this page (AdMob: device IDs, approximate location, app interactions, diagnostics; Firebase: app interactions, purchase history, device IDs, diagnostics and crash logs).
 
